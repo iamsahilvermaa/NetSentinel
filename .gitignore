@@ -1,0 +1,22 @@
+# Java
+target/
+*.class
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# Frontend
+node_modules/
+dist/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+venv/
+.venv/
